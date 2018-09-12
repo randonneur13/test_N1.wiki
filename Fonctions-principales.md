@@ -1,0 +1,4 @@
+- Gestion de la facturation
+- Gestion des clients et des prospects
+- Transfert des data vers un serveur central
+- Généré des tableaux de bord pertinents pour les décideurs ;)
